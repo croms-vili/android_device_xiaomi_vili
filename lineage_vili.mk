@@ -16,6 +16,12 @@ TARGET_OPTIMIZED_DEXOPT := true
 TARGET_SUPPORTED_REFRESH_RATES := 60,120
 WITH_GMS := true
 WITH_BCR := true
+USE_REALITY_ENGINE := true
+SURFACE_FLINGER_BOOST := true
+
+# SurfaceFlinger Refresh Rate
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
 
 # Device identifier
 PRODUCT_BRAND := Xiaomi
