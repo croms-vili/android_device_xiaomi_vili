@@ -10,8 +10,7 @@ $(call inherit-product, device/xiaomi/vili/device.mk)
 $(call inherit-product, vendor/clover/config/common_full_phone.mk)
 
 # Signing keys
--include vendor/clover-priv/keys/keys.mk
--include vendor/lineage-priv/keys/keys.mk
+-include vendor/signify/keys/keys.mk
 
 # Clover Flags
 CLOVER_MAINTAINER := "Pranjal Singh"
