@@ -12,6 +12,7 @@ $(call inherit-product, vendor/clover/config/common_full_phone.mk)
 # Clover Flags
 CLOVER_MAINTAINER := "Pranjal Singh"
 WITH_GMS := true
+TARGET_DISABLE_EPPE := true
 
 # Extras
 TARGET_FACE_UNLOCK_SUPPORTED := true
