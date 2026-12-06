@@ -1,0 +1,11 @@
+android_app_import {
+    name: "BakaSU",
+    apk: "BakaSU.apk",
+    presigned: true,
+    preprocessed: true,
+    skip_preprocessed_apk_checks: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}

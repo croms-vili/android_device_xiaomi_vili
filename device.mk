@@ -48,4 +48,8 @@ $(call inherit-product, vendor/xiaomi/vili/vili-vendor.mk)
 
 # Enable UVC support
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.usb.uvc.enabled=true 
+    ro.usb.uvc.enabled=true
+
+# KernelSU Manager
+PRODUCT_PACKAGES += \
+    BakaSU
