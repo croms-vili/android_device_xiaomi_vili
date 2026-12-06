@@ -53,3 +53,10 @@ PRODUCT_VENDOR_PROPERTIES += \
 # KernelSU Manager
 PRODUCT_PACKAGES += \
     BakaSU
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/prebuilt/BakaSU/lib/arm64/libadbroot.so:$(TARGET_COPY_OUT_PRODUCT)/app/BakaSU/lib/arm64/libadbroot.so \
+    $(LOCAL_PATH)/prebuilt/BakaSU/lib/arm64/libandroidx.graphics.path.so:$(TARGET_COPY_OUT_PRODUCT)/app/BakaSU/lib/arm64/libandroidx.graphics.path.so \
+    $(LOCAL_PATH)/prebuilt/BakaSU/lib/arm64/libdatastore_shared_counter.so:$(TARGET_COPY_OUT_PRODUCT)/app/BakaSU/lib/arm64/libdatastore_shared_counter.so \
+    $(LOCAL_PATH)/prebuilt/BakaSU/lib/arm64/libkernelsu.so:$(TARGET_COPY_OUT_PRODUCT)/app/BakaSU/lib/arm64/libkernelsu.so \
+    $(LOCAL_PATH)/prebuilt/BakaSU/lib/arm64/libksud.so:$(TARGET_COPY_OUT_PRODUCT)/app/BakaSU/lib/arm64/libksud.so

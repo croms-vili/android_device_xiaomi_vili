@@ -47,3 +47,6 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Include proprietary files
 include vendor/xiaomi/vili/BoardConfigVendor.mk
+
+# Allow copying BakaSU extracted JNI libs alongside the presigned/preprocessed APK
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
