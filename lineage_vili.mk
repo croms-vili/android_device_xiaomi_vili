@@ -9,6 +9,9 @@ $(call inherit-product, device/xiaomi/vili/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Signing Keys
+-include vendor/lineage-priv/keys/keys.mk
+
 # Lunaris Flags
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_CUSTOM_UDFPS := true
