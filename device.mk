@@ -23,6 +23,7 @@ PRODUCT_PACKAGES += \
     SettingsOverlayVili \
     SettingsProviderOverlayVili \
     SystemUIOverlayVili \
+    UpdaterOverlayVili \
     WifiOverlayVili \
     NfcOverlayVili
 
